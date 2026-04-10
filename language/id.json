@@ -1,0 +1,24 @@
+{
+  "semantics": [
+    {
+      "label": "Lebar",
+      "description": "Lebar iFrame dalam format yang sesuai CSS. Bawaan: \"500px\""
+    },
+    {
+      "label": "Lebar minimum",
+      "description": "Lebar minimum iFrame dalam format yang sesuai CSS. Bawaan: \"300px\""
+    },
+    {
+      "label": "Tinggi",
+      "description": "Tinggi iFrame dalam format yang sesuai CSS. Bawaan: \"500px\""
+    },
+    {
+      "label": "Sumber",
+      "description": "URI ke dokumen eksternal, atau jalur ke dokumen yang ditemukan di dalam H5P (di bawah /content)"
+    },
+    {
+      "label": "Ubah ukuran didukung",
+      "description": "Jika diaktifkan, tombol layar penuh akan ditampilkan, dan H5P akan diubah ukurannya agar sesuai dengan lingkungannya"
+    }
+  ]
+}
